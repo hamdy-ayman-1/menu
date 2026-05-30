@@ -1,0 +1,203 @@
+{
+  "restaurant": {
+    "name": "برجر آند كوايت",
+    "logo": "https://images.unsplash.com/photo-1550547660-d9450f859349?w=200&auto=format&fit=crop&q=80",
+    "phone": "201037457334",
+    "currency": "ج.م",
+    "cover": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&auto=format&fit=crop&q=80",
+    "hours": "12:00 م - 02:00 ص",
+    "address": "القاهرة، مصر",
+    "whatsapp": "201037457334"
+  },
+  "categories": [
+    { "id": 1, "name": "برجر", "name_en": "Burgers" },
+    { "id": 2, "name": "بيتزا", "name_en": "Pizza" },
+    { "id": 3, "name": "مشروبات", "name_en": "Beverages" },
+    { "id": 4, "name": "حلويات", "name_en": "Desserts" },
+    { "id": 5, "name": "عروض خاصة", "name_en": "Special Offers" },
+    { "id": 6, "name": "مقبلات", "name_en": "Appetizers" },
+    { "id": 7, "name": "سلطات", "name_en": "Salads" }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "دبل تشيز برجر",
+      "name_en": "Double Cheese Burger",
+      "description": "قطعتين من لحم البقر المشوي (200 جرام) مع الجبن السويسري الذائب، الخس الطازج، الطماطم، البصل، والصلصة السرية. يقدم مع بطاطس مقرمشة.",
+      "description_en": "Two grilled beef patties (200g) with melted Swiss cheese, fresh lettuce, tomatoes, onions, and secret sauce. Served with crispy fries.",
+      "price": 180,
+      "category": 1,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&auto=format&fit=crop&q=80",
+      "discount": "خصم 15%"
+    },
+    {
+      "id": 2,
+      "name": "برجر دجاج مقرمش",
+      "name_en": "Crispy Chicken Burger",
+      "description": "صدر دجاج مقرمش (180 جرام) مع صلصة المايونيز الحارة، الخس الطازج، شرائح الطماطم، وخيار مخلل. يقدم مع بطاطس ومشروب غازي.",
+      "description_en": "Crispy chicken breast (180g) with spicy mayo sauce, fresh lettuce, tomato slices, and pickles. Served with fries and a soft drink.",
+      "price": 140,
+      "category": 1,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?w=500&auto=format&fit=crop&q=80",
+      "discount": "خصم 10%"
+    },
+    {
+      "id": 3,
+      "name": "برجر نباتي",
+      "name_en": "Veggie Burger",
+      "description": "برجر نباتي 100% من الحمص والفول والجزر مع الصلصة النباتية، الخس، الطماطم، والأفوكادو. مناسب للنباتيين.",
+      "description_en": "100% veggie patty made of chickpeas, fava beans, and carrots with vegan sauce, lettuce, tomatoes, and avocado.",
+      "price": 120,
+      "category": 1,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1585238342024-78d387f4a707?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 4,
+      "name": "بيتزا سوبر سوبريم",
+      "name_en": "Super Supreme Pizza",
+      "description": "بيتزا حجم كبير (30 سم) غنية بقطع اللحم، البيبروني، النقانق، الفلفل الأخضر، الزيتون الأسود، الفطر، والجبن الموزاريلا الذائبة.",
+      "description_en": "Large pizza (30cm) loaded with beef, pepperoni, sausage, green peppers, black olives, mushrooms, and melted mozzarella cheese.",
+      "price": 220,
+      "category": 2,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 5,
+      "name": "بيتزا مارغريتا",
+      "name_en": "Margherita Pizza",
+      "description": "بيتزا كلاسيكية (28 سم) مع صلصة الطماطم الطازجة، جبنة موزاريلا غنية، ريحان طازج، وزيت زيتون إيطالي.",
+      "description_en": "Classic pizza (28cm) with fresh tomato sauce, rich mozzarella cheese, fresh basil, and Italian olive oil.",
+      "price": 160,
+      "category": 2,
+      "available": false,
+      "image": "https://images.unsplash.com/photo-1604068549290-dea0e4a305ca?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 6,
+      "name": "بيتزا بيبروني",
+      "name_en": "Pepperoni Pizza",
+      "description": "بيتزا حارة (30 سم) مع طبقة مزدوجة من البيبروني المدخن، جبنة موزاريلا، صلصة الطماطم الحارة، والفلفل الحار.",
+      "description_en": "Spicy pizza (30cm) with double layer of smoked pepperoni, mozzarella cheese, spicy tomato sauce, and chili peppers.",
+      "price": 200,
+      "category": 2,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1628840042765-356cda07504e?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 7,
+      "name": "موجيتو ليمون ونعناع",
+      "name_en": "Lemon Mint Mojito",
+      "description": "مشروب منعش محضر من الليمون الطازج، أوراق النعناع الخضراء، السكر البني، والمياه الغازية. يقدم مع مكعبات الثلج.",
+      "description_en": "Refreshing drink made with fresh lemon, green mint leaves, brown sugar, and sparkling water. Served with ice cubes.",
+      "price": 50,
+      "category": 3,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 8,
+      "name": "كابتشينو",
+      "name_en": "Cappuccino",
+      "description": "اسبريسو إيطالي أصلي مع حليب مبخر ورغوة كثيفة، يرش فوقها قرفة أو كاكاو حسب الرغبة.",
+      "description_en": "Authentic Italian espresso with steamed milk and thick foam, sprinkled with cinnamon or cocoa.",
+      "price": 45,
+      "category": 3,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 9,
+      "name": "عصير برتقال طازج",
+      "name_en": "Fresh Orange Juice",
+      "description": "عصير برتقال طازج 100% من البرتقال البلدي، بارد ومنعش، غني بفيتامين سي.",
+      "description_en": "100% fresh orange juice from local oranges, cold and refreshing, rich in Vitamin C.",
+      "price": 40,
+      "category": 3,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1613478223719-2ab802602423?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 10,
+      "name": "مولتن كيك دافئ",
+      "name_en": "Warm Molten Cake",
+      "description": "كيك الشوكولاتة الغني بقلب شوكولاتة داكنة ذائب (70% كاكاو)، يقدم مع آيس كريم فانيليا وصلصة الشوكولاتة الإضافية.",
+      "description_en": "Rich chocolate cake with a dark melted chocolate center (70% cocoa), served with vanilla ice cream and extra chocolate sauce.",
+      "price": 85,
+      "category": 4,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 11,
+      "name": "تشيز كيك نيويورك",
+      "name_en": "New York Cheesecake",
+      "description": "تشيز كيك كريمي على الطريقة الأمريكية مع صلصة التوت البري الطازج، بسكويت قاعدة غني بالزبدة.",
+      "description_en": "Creamy American-style cheesecake with fresh cranberry sauce, buttery biscuit base.",
+      "price": 70,
+      "category": 4,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 12,
+      "name": "كنافة بالقشطة",
+      "name_en": "Kunafa with Cream",
+      "description": "كنافة ناعمة محشوة بالقشطة الطازجة والفستق الحلبي، مزيّنة بقطرات من ماء الورد والقطر الذهبي.",
+      "description_en": "Soft kunafa filled with fresh cream and pistachios, garnished with rose water drops and golden syrup.",
+      "price": 65,
+      "category": 4,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 14,
+      "name": "أجنحة دجاج حارة",
+      "name_en": "Spicy Chicken Wings",
+      "description": "6 قطع أجنحة دجاج متبلة بصوص البافلو الحار، تقدم مع صوص الجبن الأزرق وأعواد الكرفس.",
+      "description_en": "6 chicken wings marinated in spicy buffalo sauce, served with blue cheese sauce and celery sticks.",
+      "price": 90,
+      "category": 6,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1567620832903-9fc6debc209f?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 16,
+      "name": "سلطة يونانية",
+      "name_en": "Greek Salad",
+      "description": "خيار، طماطم، فلفل ألوان، زيتون كالاماتا، جبنة فيتا يونانية، مع صلصة الزيتون والزعتر.",
+      "description_en": "Cucumbers, tomatoes, colorful peppers, kalamata olives, Greek feta cheese, with olive and thyme dressing.",
+      "price": 65,
+      "category": 7,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&auto=format&fit=crop&q=80"
+    },
+    {
+      "id": 17,
+      "name": "عرض التوفير العائلي",
+      "name_en": "Family Saver Deal",
+      "description": "عرض اقتصادي لـ 4 أشخاص: عدد 2 دبل تشيز برجر + 1 بيتزا سوبر سوبريم حجم وسط + بطاطس حجم عائلي (كبير) + 1 لتر كولا.",
+      "description_en": "Budget deal for 4 people: 2 Double Cheese Burgers + 1 Medium Super Supreme Pizza + Large Family Fries + 1 Liter Cola.",
+      "price": 450,
+      "category": 5,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=500&auto=format&fit=crop&q=80",
+      "discount": "وفر 80 ج.م"
+    },
+    {
+      "id": 18,
+      "name": "عرض العزاب",
+      "name_en": "Single's Deal",
+      "description": "وجبة فردية متكاملة: برجر دجاج مقرمش + بطاطس وسط + كولا (علبة) + مولتن كيك صغير.",
+      "description_en": "Complete individual meal: Crispy Chicken Burger + Medium Fries + Can of Cola + Small Molten Cake.",
+      "price": 180,
+      "category": 5,
+      "available": true,
+      "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=500&auto=format&fit=crop&q=80",
+      "discount": "وفر 35 ج.م"
+    }
+  ]
+}

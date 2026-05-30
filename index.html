@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Restaurant Menu</title>
+    <!-- Google Fonts - Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- CSS Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+   <!-- Header Section -->
+<header class="main-header">
+    <div class="header-container">
+        <div class="header-left">
+            <button id="theme-toggle" class="icon-btn" aria-label="تبديل الوضع الليلي">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button id="lang-toggle" class="lang-btn" aria-label="تغيير اللغة">
+                <i class="fas fa-globe"></i>
+            </button>
+        </div>
+        <div class="header-actions">
+            <button id="qr-btn" class="icon-btn" aria-label="عرض كود QR">
+                <i class="fas fa-qrcode"></i>
+            </button>
+        </div>
+    </div>
+</header>
+
+    <!-- Cover & Restaurant Info -->
+    <section class="hero-section">
+        <div class="cover-container">
+            <img id="rest-cover" class="cover-img" src="" alt="غلاف المطعم" loading="lazy">
+            <div class="logo-wrapper">
+                <img id="rest-logo" class="logo-img" src="" alt="شعار المطعم" loading="lazy">
+            </div>
+        </div>
+        <div class="rest-details">
+            <h1 id="rest-name">...</h1>
+            <p id="rest-info" class="rest-sub-info">
+                <span><i class="fas fa-clock"></i> <span id="rest-hours">...</span></span>
+                <span><i class="fas fa-map-marker-alt"></i> <span id="rest-address">...</span></span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Search & Filters -->
+    <section class="controls-section">
+        <div class="search-bar">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" id="search-input" placeholder="ابحث عن وجبتك المفضلة...">
+            <button id="filter-toggle-btn" class="filter-btn-toggle" aria-label="فلاتر إضافية">
+                <i class="fas fa-sliders-h"></i>
+            </button>
+        </div>
+
+        <!-- Collapsible Filters -->
+        <div id="advanced-filters" class="advanced-filters hidden">
+            <div class="filter-group">
+                <label for="price-range">الحد الأقصى للسعر: <span id="price-val">الكل</span></label>
+                <input type="range" id="price-range" min="0" max="500" value="500">
+            </div>
+            <div class="filter-group-row">
+                <label class="switch">
+                    <input type="checkbox" id="available-only">
+                    <span class="slider round"></span>
+                </label>
+                <span>المنتجات المتاحة فقط</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dynamic Categories -->
+    <section class="categories-section">
+        <div class="categories-container" id="categories-scroll">
+            <!-- ستضاف التصنيفات تلقائياً هنا -->
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section">
+        <div class="products-grid" id="products-grid">
+            <!-- ستضاف المنتجات تلقائياً هنا -->
+        </div>
+    </section>
+
+    <!-- Product Detail Modal -->
+    <div id="product-detail-modal" class="product-detail-modal hidden">
+        <div class="product-detail-container">
+            <div class="product-detail-header">
+                <button id="close-detail-btn" class="back-btn">
+                    <i class="fas fa-arrow-right"></i>
+                </button>
+                <h3 id="detail-header-title">تفاصيل الوجبة</h3>
+            </div>
+            <div id="product-detail-content">
+                <!-- محتوى تفاصيل المنتج -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Action Button for Cart -->
+    <button id="cart-floating-btn" class="cart-floating-btn hidden">
+        <div class="cart-badge" id="cart-badge">0</div>
+        <i class="fas fa-shopping-bag"></i>
+    </button>
+
+    <!-- Cart Sidebar / Bottom Sheet -->
+    <div id="cart-overlay" class="cart-overlay hidden">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3>سلة الطلبات</h3>
+                <button id="close-cart-btn" class="close-btn">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- المنتجات المضافة ستعرض هنا -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-summary">
+                    <span>الإجمالي:</span>
+                    <strong id="cart-total-price">0</strong> <span id="cart-currency"></span>
+                </div>
+                <button id="checkout-btn" class="primary-btn">متابعة الطلب عبر الواتساب</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Details Modal -->
+    <div id="checkout-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>معلومات الطلب</h3>
+                <button id="close-checkout-btn" class="close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="client-name">الاسم الكريم:</label>
+                    <input type="text" id="client-name" placeholder="أدخل اسمك هنا..." required>
+                </div>
+                <div class="form-group">
+                    <label for="table-number">رقم الطاولة / التوصيل:</label>
+                    <input type="text" id="table-number" placeholder="رقم الطاولة أو كتابة خارجي" required>
+                </div>
+                <button id="send-whatsapp-btn" class="whatsapp-send-btn">
+                    <i class="fab fa-whatsapp"></i> تأكيد وإرسال عبر WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- QR Code Modal -->
+    <div id="qr-modal" class="modal-overlay hidden">
+        <div class="modal-content qr-content">
+            <div class="modal-header">
+                <h3>رمز الـ QR الخاص بالمنيو</h3>
+                <button id="close-qr-btn" class="close-btn">&times;</button>
+            </div>
+            <div class="modal-body qr-body">
+                <div id="qrcode"></div>
+                <p class="qr-info">امسح الكود لفتح القائمة مباشرة من هاتفك</p>
+                <button id="download-qr-btn" class="primary-btn"><i class="fas fa-download"></i> تحميل كود الـ QR كصورة</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- QRCode Generator Script (CDN) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <!-- App Main Script -->
+    <script src="app.js"></script>
+</body>
+</html>
